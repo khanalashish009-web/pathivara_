@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pathivara Sports - Your Ultimate Sports Destination</title>
+    <meta name="description" content="Pathivara Sports - Premium sports equipment and accessories in Urlabari, Morang and Damak, Jhapa. Football, Cricket, Badminton & more.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">Pathivara Sports</div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#products" class="nav-link" data-section="products">Products</a></li>
+                <li><a href="#features" class="nav-link" data-section="features">Why Us</a></li>
+                <li><a href="#branches" class="nav-link" data-section="branches">Branches</a></li>
+                <li><a href="#gallery" class="nav-link" data-section="gallery">Gallery</a></li>
+                <!-- <li><a href="#testimonials" class="nav-link" data-section="testimonials">Reviews</a></li> -->
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content reveal">
+            <h1>Pathivara Sports</h1>
+            <p>Your Ultimate Sports Destination</p>
+            <div class="cta-buttons">
+                <a href="#products" class="cta-btn btn-primary">Explore Products</a>
+                <!-- <a href="#products" class="cta-btn btn-secondary"></a> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section reveal">
+        <h2 class="section-title">About Pathivara Sports</h2>
+        <div class="about-content">
+            <div class="glass-card">
+                <h3>Premium Sports Gear</h3>
+                <p>Pathivara Sports provides high-quality sports equipment and accessories for athletes and sports lovers. From professional cricket kits to premium football boots, we have everything you need to excel in your game.</p>
+                <div class="branches">
+                    <div class="branch">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Urlabari, Morang</span>
+                    </div>
+                    <div class="branch">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Damak, Jhapa</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="https://scontent.fbdp2-1.fna.fbcdn.net/v/t1.15752-9/514868049_1035848622084478_5268964750367925830_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOmNvbnRyb2wiXX0%3D&_nc_ohc=jhfOGTiSuNEQ7kNvwFUP3Z9&_nc_oc=AdrqdUMj8aCm2Kb8OgXWY8-MbSPMCzv0DkJtl7flTqu91mNcC0iB2ONzMp50sM57ZiyRWK98yYfnwrhgw9tb0MiG&_nc_zt=23&_nc_ht=scontent.fbdp2-1.fna&_nc_ss=7f6a8&oh=03_Q7cD5QHxMsAEDX5Yi0rK7E6_vkavb8JTXGUusa5Q6vtJ15inog&oe=6A2E4B39" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section">
+        <h2 class="section-title">Our Products</h2>
+        <div class="category-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="football">Football</button>
+            <button class="filter-btn" data-filter="badminton">Badminton</button>
+            <button class="filter-btn" data-filter="cricket">Cricket</button>
+            <button class="filter-btn" data-filter="etc">etc</button>
+        </div>
+        <div class="products-grid" id="products-grid">
+            <!-- Products populated by JS -->
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="features" class="section">
+        <h2 class="section-title">Why Choose Us</h2>
+        <div class="features-grid">
+            <div class="glass-card feature-card reveal">
+                <div class="feature-icon"><i class="fas fa-medal"></i></div>
+                <h3>Premium Quality</h3>
+                <p>Top-brand equipment tested by professional athletes</p>
+            </div>
+            <div class="glass-card feature-card reveal">
+                <div class="feature-icon"><i class="fas fa-tags"></i></div>
+                <h3>Affordable Price</h3>
+                <p>Best value for money without compromising quality</p>
+            </div>
+            <div class="glass-card feature-card reveal">
+                <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Trusted Store</h3>
+                <p>Serving sports community for years with excellence</p>
+            </div>
+            <div class="glass-card feature-card reveal">
+                <div class="feature-icon"><i class="fas fa-boxes"></i></div>
+                <h3>Wide Range</h3>
+                <p>Complete sports equipment under one roof</p>
+            </div>
+            <div class="glass-card feature-card reveal">
+                <div class="feature-icon"><i class="fas fa-smile"></i></div>
+                <h3>Friendly Service</h3>
+                <p>Expert advice and personalized customer service</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Branches Section -->
+    <section id="branches" class="section">
+        <h2 class="section-title">Our Branches</h2>
+        <div class="branches-grid">
+            <div class="branch-card reveal">
+                <div class="branch-info">
+                    <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/691037398_2429526514153553_8027633609227513985_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOmNvbnRyb2wiXX0%3D&_nc_ohc=V5sorV6QHzIQ7kNvwEl9_Gw&_nc_oc=AdrxgNqZDiflaJxIGrkdtuUmCOdVcY_SnPSHkqhfAt30Wng23qiZPYivVymwf5_z045iFvnzvXOimBYSqTl4ytIa&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&oh=03_Q7cD5QFsghh7jsMFEzzfWPlwRjRI8AYZflIxhQLMVHvgvQSP_g&oe=6A2E5AB9" style="width:100%; height:100%; object-fit:cover;" alt="URL_branch">
+                    <h3>Damak, Jhapa</h3>
+                    <p class="in">Main branch with complete sports equipment range</p>
+                    <a href="https://maps.app.goo.gl/S8HwjTtwbsyR2KoRA?g_st=ai" target="_blank" class="cta-btn btn-primary branch-btn but">Get Directions</a>
+                </div>
+            </div>
+            <div class="branch-card reveal">
+                <div class="branch-info">
+                    <img src="https://scontent.fbdp2-1.fna.fbcdn.net/v/t1.15752-9/696283661_1518431419626975_5118664448085401982_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOmNvbnRyb2wiXX0%3D&_nc_ohc=dXQ6bX4HiDYQ7kNvwFW8wpk&_nc_oc=AdqKKVN3pK-psJwHfeOOQQu3AElfk5MHB2dWIVho4GEkzWGA2Y_PYbPl7qZtHcbofC35-Bcdw_gaMPDdhymegwmo&_nc_zt=23&_nc_ht=scontent.fbdp2-1.fna&_nc_ss=7f6a8&oh=03_Q7cD5QE1L8ETqKQI6z5Om8x0cB4GANqPWBVLv8SMRRCBQsw7Eg&oe=6A2E3C78" style="width:100%; height:100%; object-fit:cover;" alt="URL_branch">
+                    <h3>Urlabari, Morang</h3>
+                    <p class="in">Your local sports destination with premium gear</p>
+                    <a href="https://maps.app.goo.gl/xnjzoPmfN4qbLRg7A?g_st=ai" target="_blank" class="cta-btn btn-primary branch-btn but">Get Directions</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section">
+        <h2 class="section-title">Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item reveal" style="--i:1"><img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/462542730_1953993588418158_3363035784777881405_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOmNvbnRyb2wiXX0%3D&_nc_ohc=0fHZ8JljpwoQ7kNvwFew83-&_nc_oc=AdqUFDtmBzLshyb78oS1q6pgXa9M3ztrYN5E3BSe2pCRNwmJuqiNsXJ18WMFaYKPj9SbfKKAewj5dE6JRITzII-U&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&oh=03_Q7cD5QFDUTUouf1HCkVM8BTTtFsrV4ymeSt5RFlj1G_ulVBScQ&oe=6A2E4FB4" style="width:100%; height:100%; object-fit:cover;" alt="gallery"></div>
+            <div class="gallery-item reveal" style="--i:2"><img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/690862397_1651312262830523_8389853487738973788_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOmNvbnRyb2wiXX0%3D&_nc_ohc=iubtg4WrfkQQ7kNvwH7MQ2R&_nc_oc=Ado_jTHOxSvT8GHwSGxbygjemgyR9fPyKVc0rzZKhvUBHUFXAjIygZquFoVtgI5ebqFNYrXiRqXNvzCWQEXt-Hph&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&oh=03_Q7cD5QFsvmNd4KsQjIu_19gj05wTjIIJXcx_lW7Cu-NYhqM5bA&oe=6A2E418E" style="width:100%; height:100%; object-fit:cover;" alt=""></div>
+            <div class="gallery-item reveal" style="--i:3"><img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/642825766_941773754892894_8769745303125213906_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOmNvbnRyb2wiXX0%3D&_nc_ohc=EJve7KGwgGIQ7kNvwHB-HaX&_nc_oc=AdrPFQ2PDPdfxRnn-kRex9swKA7uvV9Kwb3fc06T76XC7dxvm5yrT92Pq3ljSsQDqd6j4t-2-jG8LDn6RqfpUFPD&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&oh=03_Q7cD5QFExqseN6Q_KY5agVeOPwRhYQb9mFXXZmphMZzyBWLM1A&oe=6A2E679D" style="width:100%; height:100%; object-fit:cover;" alt=""></div>
+        </div>
+    </section>
+
+
+    <!-- Owner Section -->
+
+    <section id="owner" class="section">
+        <h2 class="section-title">Our Founders</h2>
+        <div class="owners-grid">
+            <!-- Owner 1 Card -->
+            <div class="owner-card glass-card reveal">
+                <div class="owner-photo"><img style="height: 40vh;" src="https://scontent.fbdp2-1.fna.fbcdn.net/v/t1.15752-9/674981103_1526813645774830_4647012475615506259_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOmNvbnRyb2wiXX0%3D&_nc_ohc=w7lE2eeZ7sYQ7kNvwEzYgDA&_nc_oc=AdrXNkO-6GKzAlCdTc13sHNbGU9YTJqALH3lpm-A0noZI_5oezdvqiFTw45oJIbJvioEZasdmub3QR8Of8BHyV33&_nc_zt=23&_nc_ht=scontent.fbdp2-1.fna&_nc_ss=7f6a8&oh=03_Q7cD5QEMaHiT_MRNCGD-nipZrJ_i4XqXqMQJkc9k2F2veehjQQ&oe=6A2E58CE" alt="owner">
+                    <div class="photo-overlay"></div>
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="owner-info">
+                    <h3 class="owner-name">Mahananda Koirala</h3>
+                    <div class="owner-role">Owner</div>
+                    <div class="owner-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+9779812345678">+9779849280144</a>
+                    </div>
+                    <div class="owner-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Damak, Jhapa</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Owner 2 Card -->
+            <div class="owner-card glass-card reveal">
+                <div class="owner-photo"><img style="height: 40vh;" src="https://scontent.fbdp2-1.fna.fbcdn.net/v/t1.15752-9/694251511_995547199536093_4247205516499279248_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOmNvbnRyb2wiXX0%3D&_nc_ohc=6YtNjQGrVvkQ7kNvwEx_Owr&_nc_oc=AdrsoYaIRJj4J9Gf2j5xWLhsAn_ezMOi3D6UMMlgLVKq-VzQL8muvyfRs_wT4UnV3aUH4xDIOFN2shMy8KAvDXj_&_nc_zt=23&_nc_ht=scontent.fbdp2-1.fna&_nc_ss=7f6a8&oh=03_Q7cD5QHU6HKi2HEvSFnMBjwiVZt67l-pl_EsMdb56m65URA1gw&oe=6A2E6D20" alt="owner">
+                    <div class="photo-overlay"></div>
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="owner-info">
+                    <h3 class="owner-name">Bholanath Koirala</h3>
+                    <div class="owner-role">Owner</div>
+                    <div class="owner-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+9779818765432">+9779827304737</a>
+                    </div>
+                    <div class="owner-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Urlabari, Morang</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="testimonial-container">
+            <div class="testimonial-slider" id="testimonial-slider">
+                <div class="testimonial active reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"Best sports store in town! Got my cricket kit at amazing price. Quality is top-notch!"</p>
+                    <h4>- Arun Rijal</h4>
+                </div>
+                <div class="testimonial reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"Professional badminton rackets and excellent service. Highly recommended!"</p>
+                    <h4>- Sita Karki</h4>
+                </div>
+                <div class="testimonial reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"Football boots are amazing! Comfortable and durable. Will shop again."</p>
+                    <h4>- Anil Gurung</h4>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="contact-item reveal">
+                    <i class="fas fa-phone contact-icon"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+977 9849280144</p>
+                    </div>
+                </div>
+                <div class="contact-item reveal">
+                    <i class="fas fa-envelope contact-icon"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>  </p>
+                    </div>
+                </div>
+                <div class="contact-item reveal">
+                    <i class="fas fa-clock contact-icon"></i>
+                    <div>
+                        <h4>Hours</h4>
+                        <p>7AM - 8PM (Daily)</p>
+                    </div>
+                </div>
+                <div class="social-icons">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="contact-form reveal">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="cta-btn btn-primary form-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Pathivara Sports</h3>
+                <p>Your trusted sports partner for premium equipment</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#branches">Branches</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Pathivara Sports. Designed for Pathivara Sports. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+<!-- <img src="" alt=""> -->
